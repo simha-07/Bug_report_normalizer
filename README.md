@@ -8,7 +8,7 @@ A standalone Python prototype that turns rough bug notes into a structured JSON 
 python app.py
 ```
 
-Open '''<http://127.0.0.1:8000>'''. The UI posts notes to the local Python process, which calls the same `normalize()` function as the CLI. It binds to loopback only. To share it publicly, deploy the project to a Python host and configure its web process to run `python app.py` (the host must provide a port mapping; update the bind address/port for that platform).
+Open ```<http://127.0.0.1:8000>```. The UI posts notes to the local Python process, which calls the same `normalize()` function as the CLI. It binds to loopback only. To share it publicly, deploy the project to a Python host and configure its web process to run `python app.py` (the host must provide a port mapping; update the bind address/port for that platform).
 
 ## Run
 
